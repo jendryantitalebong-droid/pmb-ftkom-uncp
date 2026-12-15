@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galeri | PMB FTKOM UNCP</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap navbar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo-uncp.png" alt="Logo UNCP" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+        <span class="mark" hidden>◇</span>
+        <span>
+          Universitas Cokroaminoto Palopo
+          <small>Fakultas Teknik Komputer</small>
+        </span>
+      </a>
+      <button id="menu" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+      <nav id="nav">
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="program-studi.html">Program Studi</a>
+        <a href="pmb.html">PMB</a>
+        <a href="galeri.html" aria-current="page">Galeri</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <div class="wrap">
+        <small>Beranda / Galeri Kegiatan</small>
+        <h1>Galeri Kegiatan</h1>
+        <p>Berbagai ilustrasi kegiatan akademik dan kemahasiswaan.</p>
+      </div>
+    </section>
+
+    <section class="wrap content">
+      <div class="filters">
+        <button data-filter="Semua" aria-pressed="true">Semua</button>
+        <button data-filter="Akademik" aria-pressed="false">Akademik</button>
+        <button data-filter="Laboratorium" aria-pressed="false">Laboratorium</button>
+        <button data-filter="Kemahasiswaan" aria-pressed="false">Kemahasiswaan</button>
+        <button data-filter="Kegiatan Kampus" aria-pressed="false">Kegiatan Kampus</button>
+      </div>
+
+      <div class="grid three">
+        <figure data-category="Laboratorium">
+          <button class="zoom" data-image="assets/lab.jpeg" data-title="Laboratorium Komputer">
+            <img src="assets/lab.jpeg" alt="Ilustrasi Laboratorium Komputer">
+          </button>
+          <figcaption>Laboratorium Komputer</figcaption>
+        </figure>
+
+        <figure data-category="Akademik">
+          <button class="zoom" data-image="assets/akademik.png" data-title="Kegiatan Akademik">
+            <img src="assets/akademik.png" alt="Ilustrasi Kegiatan Akademik">
+          </button>
+          <figcaption>Kegiatan Akademik</figcaption>
+        </figure>
+
+        <figure data-category="Akademik">
+          <button class="zoom" data-image="assets/seminar.png" data-title="Seminar Teknologi">
+            <img src="assets/seminar.png" alt="Ilustrasi Seminar Teknologi">
+          </button>
+          <figcaption>Seminar Teknologi</figcaption>
+        </figure>
+
+        <figure data-category="Kemahasiswaan">
+          <button class="zoom" data-image="assets/kompetensi.png" data-title="Kompetisi Mahasiswa">
+            <img src="assets/kompetisi.png" alt="Ilustrasi Kompetisi Mahasiswa">
+          </button>
+          <figcaption>Kompetisi Mahasiswa</figcaption>
+        </figure>
+
+        <figure data-category="Kegiatan Kampus">
+          <button class="zoom" data-image="assets/abdi.jpeg" data-title="Pengabdian Masyarakat">
+            <img src="assets/abdi.jpeg" alt="Ilustrasi Pengabdian Masyarakat">
+          </button>
+          <figcaption>Pengabdian Masyarakat</figcaption>
+        </figure>
+
+        <figure data-category="Kegiatan Kampus">
+          <button class="zoom" data-image="assets/kampus.jpeg" data-title="Kegiatan Kampus">
+            <img src="assets/kampus.jpeg" alt="Ilustrasi Kegiatan Kampus">
+          </button>
+          <figcaption>Kegiatan Kampus</figcaption>
+        </figure>
+      </div>
+
+      <p>
+        Gambar bukan dokumentasi resmi. 
+        <a href="https://ftkom.uncp.ac.id/">Lihat berita dan foto resmi fakultas ↗</a>
+      </p>
+
+      <dialog id="lightbox">
+        <button id="close">Tutup ×</button>
+        <img alt="">
+        <p></p>
+      </dialog>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap grid three">
+      <div>
+        <strong>Universitas Cokroaminoto Palopo</strong>
+        <p>Fakultas Teknik Komputer</p>
+        <small>Jendryanti Talebong · 2304411361</small>
+      </div>
+      <div>
+        <strong>Tautan Cepat</strong>
+        <div class="footerlinks">
+          <a href="index.html">Beranda</a>
+          <a href="profil.html">Profil</a>
+          <a href="program-studi.html">Program Studi</a>
+          <a href="pmb.html">PMB</a>
+          <a href="galeri.html" aria-current="page">Galeri</a>
+          <a href="kontak.html">Kontak</a>
+        </div>
+      </div>
+      <div>
+        <strong>Informasi resmi</strong>
+        <p>
+          <a href="https://pmb.uncp.ac.id/">Portal PMB ↗</a> · 
+          <a href="https://ftkom.uncp.ac.id/">Fakultas ↗</a>
+        </p>
+        <button id="share">Bagikan website</button>
+        <small id="status" role="status"></small>
+      </div>
+    </div>
+    <div class="wrap footnote">
+      Website ini merupakan hasil penugasan mahasiswa dan bukan website resmi PMB UNCP.
+    </div>
+  </footer>
+</body>
+</html>
